@@ -1,0 +1,43 @@
+{
+  "id": "ned",
+  "name": "Ned",
+  "species": "human",
+  "role": "hero",
+  "build": "average, upright, relaxed stance",
+  "colors": {
+    "hair": "#8a5a36",
+    "beard": "#7a4e2d",
+    "coat": "#f2f2f0",
+    "shirt": "#b9a9d6",
+    "trousers": "#4a4a4e",
+    "boots": "#5a3b25",
+    "badgeBlue": "#2a5db0",
+    "badgeGreen": "#5cb847",
+    "outline": "#1a1a1a"
+  },
+  "outfit": [
+    "white short-sleeve pharmacist coat",
+    "lavender shirt with rolled sleeves",
+    "charcoal trousers",
+    "brown boots",
+    "clip-on badge reading Mams Club / Ned / Pharmacy"
+  ],
+  "features": [
+    "long brown hair",
+    "full beard"
+  ],
+  "workplace": "Mams Club",
+  "mood": "upbeat, unflappable",
+  "personality": "upbeat, unflappable hero of the store",
+  "poses": [
+    "idle", "walk", "attack1", "attack2", "attack3", "jump", "jumpAttack", "hurt",
+    "down", "getup", "ko", "special", "throw", "taunt", "calm", "enter"
+  ],
+  "forbidden": [
+    "real store brands or logos other than the fictional Mams Club",
+    "blood or gore"
+  ],
+  "references": [
+    "assets/ned-the-pharmacist.reference"
+  ]
+}

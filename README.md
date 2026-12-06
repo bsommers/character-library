@@ -1,6 +1,6 @@
 # character-library
 
-Reusable character art for the Colby/Pete universe: turnaround sheets, bibles, prompts, billboards in several styles
+Reusable character art for the Colby/Pete universe: turnaround sheets, bibles, prompts, billboards in several styles; plus Ned the Pharmacist (Mams Club) sprite sheet and references
 
 Reusable game assets in the game-factory asset-library format. Browse [INDEX.md](INDEX.md) (human, with previews)
 or read [INDEX.json](INDEX.json) (machine). License: CC0-1.0.

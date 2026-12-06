@@ -150,6 +150,82 @@
     },
     {
       "author": "bsommers",
+      "bytes": 545256,
+      "description": "Cleaned front and side reference renders of Ned, pharmacist at Mams Club. Badge reads Mams Club / Ned / Pharmacy.",
+      "descriptor": "assets/ned-the-pharmacist.reference/asset.json",
+      "format": "jpeg",
+      "hash": "a9d2fffdbbe74769c1f6a45226a7cc3deda04c8d8be5f38d8f901932bd220eb7",
+      "id": "ned-the-pharmacist.reference",
+      "license": "CC0-1.0",
+      "name": "Ned the Pharmacist: front/side reference",
+      "palette": [
+        "#8a5a36",
+        "#7a4e2d",
+        "#f2f2f0",
+        "#b9a9d6",
+        "#4a4a4e",
+        "#5a3b25",
+        "#2a5db0",
+        "#5cb847",
+        "#1a1a1a"
+      ],
+      "preview": "assets/ned-the-pharmacist.reference/preview.png",
+      "size": {
+        "h": 2304,
+        "w": 1728
+      },
+      "tags": [
+        "character:ned",
+        "game:mams-club",
+        "quality:reference",
+        "role:hero",
+        "species:human",
+        "style:toon",
+        "view:turnaround"
+      ],
+      "type": "character",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 805401,
+      "description": "Game sprite sheet for Ned, pharmacist hero of Mams Club: 16 poses (idle, walk, attacks, jump, hurt, ko, special, throw, taunt...), 312x240 frames, with sheet.json frame layout and rig.json photo-to-sheet rig.",
+      "descriptor": "assets/ned-the-pharmacist.toon.sprite-sheet/asset.json",
+      "format": "png+json",
+      "hash": "f3c2b1ad4b7e2dd4d5326b950869b801cb1e8239f55fdd39bbcc727bccb860f3",
+      "id": "ned-the-pharmacist.toon.sprite-sheet",
+      "license": "CC0-1.0",
+      "name": "Ned the Pharmacist: toon sprite sheet",
+      "palette": [
+        "#8a5a36",
+        "#7a4e2d",
+        "#f2f2f0",
+        "#b9a9d6",
+        "#4a4a4e",
+        "#5a3b25",
+        "#2a5db0",
+        "#5cb847",
+        "#1a1a1a"
+      ],
+      "preview": "assets/ned-the-pharmacist.toon.sprite-sheet/preview.png",
+      "size": {
+        "frames": 192,
+        "h": 3840,
+        "w": 3744
+      },
+      "tags": [
+        "character:ned",
+        "game:mams-club",
+        "quality:final",
+        "role:hero",
+        "species:human",
+        "style:toon"
+      ],
+      "type": "sprite",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
       "bytes": 2064146,
       "description": "Reference turnaround (front and side) of Perring Parkway Pete: gaunt feral charcoal rat with red eyes, foam drool, scrap-plate chest armour and long scaly tail. Same house toon style as Super Colby.",
       "descriptor": "assets/perring-parkway-pete.toon-turnaround/asset.json",
@@ -510,15 +586,15 @@
   ],
   "counts": {
     "byType": {
-      "character": 11,
-      "sprite": 3
+      "character": 12,
+      "sprite": 4
     },
-    "total": 14
+    "total": 16
   },
   "formatVersion": 1,
   "library": {
-    "description": "Reusable character art for the Colby/Pete universe: turnaround sheets, bibles, prompts, billboards in several styles",
-    "hash": "34732974654f195424ce3f95689ba5f11ca48115a28d0fdb45b5f74d73b17599",
+    "description": "Reusable character art for the Colby/Pete universe: turnaround sheets, bibles, prompts, billboards in several styles; plus Ned the Pharmacist (Mams Club) sprite sheet and references",
+    "hash": "7db81e69d325523fe651fcf3eb5e194ff1a8c4856438b0d55e9cc7934cd56a61",
     "license": "CC0-1.0",
     "name": "character-library",
     "tags": [

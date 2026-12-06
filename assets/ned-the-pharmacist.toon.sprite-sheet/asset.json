@@ -1,0 +1,68 @@
+{
+  "id": "ned-the-pharmacist.toon.sprite-sheet",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "author": "bsommers",
+  "palette": [
+    "#8a5a36",
+    "#7a4e2d",
+    "#f2f2f0",
+    "#b9a9d6",
+    "#4a4a4e",
+    "#5a3b25",
+    "#2a5db0",
+    "#5cb847",
+    "#1a1a1a"
+  ],
+  "preview": "preview.png",
+  "type": "sprite",
+  "name": "Ned the Pharmacist: toon sprite sheet",
+  "description": "Game sprite sheet for Ned, pharmacist hero of Mams Club: 16 poses (idle, walk, attacks, jump, hurt, ko, special, throw, taunt...), 312x240 frames, with sheet.json frame layout and rig.json photo-to-sheet rig.",
+  "format": "png+json",
+  "size": {
+    "w": 3744,
+    "h": 3840,
+    "frames": 192
+  },
+  "tags": [
+    "character:ned",
+    "game:mams-club",
+    "role:hero",
+    "species:human",
+    "style:toon",
+    "quality:final"
+  ],
+  "provenance": {
+    "game": "mams-club-ned-the-pharmacist",
+    "source": "game toon sprite sheet",
+    "note": "rig.json from photo-to-sheet pipeline; fictional Mams Club badge"
+  },
+  "files": [
+    {
+      "path": "bible.json",
+      "sha256": "3d8cca01ceae17e669ce8f82192bcc7b4f27429d443028ddd3796b7fbcd3b2e5",
+      "bytes": 1099
+    },
+    {
+      "path": "preview.png",
+      "sha256": "999611892e66b06b39856ef6dd32f19dbb02bec6365b7392d58c7be64873a52d",
+      "bytes": 85271
+    },
+    {
+      "path": "rig.json",
+      "sha256": "7cf144843e0a2ca5f2b1d6619a32d6405a161620967a7827c9189839544ba61c",
+      "bytes": 8231
+    },
+    {
+      "path": "sheet.json",
+      "sha256": "1957014bd63d81cba3ab6a732bd05c5afe5f94a0e5686731f8e3dd7b783e888f",
+      "bytes": 932
+    },
+    {
+      "path": "sheet.png",
+      "sha256": "460b320c928bfb4df466789a97a7a3185be398a18115d7d8afeabbee0e5d05f9",
+      "bytes": 709868
+    }
+  ],
+  "hash": "f3c2b1ad4b7e2dd4d5326b950869b801cb1e8239f55fdd39bbcc727bccb860f3"
+}

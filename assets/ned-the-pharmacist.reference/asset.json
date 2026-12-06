@@ -1,0 +1,62 @@
+{
+  "id": "ned-the-pharmacist.reference",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "author": "bsommers",
+  "palette": [
+    "#8a5a36",
+    "#7a4e2d",
+    "#f2f2f0",
+    "#b9a9d6",
+    "#4a4a4e",
+    "#5a3b25",
+    "#2a5db0",
+    "#5cb847",
+    "#1a1a1a"
+  ],
+  "preview": "preview.png",
+  "type": "character",
+  "name": "Ned the Pharmacist: front/side reference",
+  "description": "Cleaned front and side reference renders of Ned, pharmacist at Mams Club. Badge reads Mams Club / Ned / Pharmacy.",
+  "format": "jpeg",
+  "size": {
+    "w": 1728,
+    "h": 2304
+  },
+  "tags": [
+    "character:ned",
+    "game:mams-club",
+    "role:hero",
+    "species:human",
+    "style:toon",
+    "view:turnaround",
+    "quality:reference"
+  ],
+  "provenance": {
+    "game": "mams-club-ned-the-pharmacist",
+    "source": "cleaned reference renders"
+  },
+  "files": [
+    {
+      "path": "bible.json",
+      "sha256": "dba76ffae98f4f25a27fd1ef3fd6ccd3dcbb43de495b3ce7133db09904ae1fbe",
+      "bytes": 412
+    },
+    {
+      "path": "front.jpg",
+      "sha256": "89587b39f78f5b9ac52c2f9f51a836a4dc04a001fa7e97bd1e13b50fd5866226",
+      "bytes": 234773
+    },
+    {
+      "path": "preview.png",
+      "sha256": "925a80554b60ef585aca7b606ca8d2cc7c674e3b4f30d5d4c1ed48143b97a745",
+      "bytes": 133413
+    },
+    {
+      "path": "side.jpg",
+      "sha256": "f5eacd212def1f193d6f763f5a1f9548384bf1342c8ea063415d9886f3314020",
+      "bytes": 176658
+    }
+  ],
+  "hash": "a9d2fffdbbe74769c1f6a45226a7cc3deda04c8d8be5f38d8f901932bd220eb7"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ned",
+  "name": "Ned",
+  "species": "human",
+  "role": "hero",
+  "outfit": [
+    "white short-sleeve pharmacist coat",
+    "lavender shirt with rolled sleeves",
+    "charcoal trousers",
+    "brown boots",
+    "clip-on badge reading Mams Club / Ned / Pharmacy"
+  ],
+  "features": ["long brown hair", "full beard"],
+  "workplace": "Mams Club",
+  "personality": "upbeat, unflappable hero of the store"
+}

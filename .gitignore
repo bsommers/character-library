@@ -4,3 +4,5 @@ out/
 !assets/**
 .env
 .env.*
+sources/ned-the-pharmacist/ted_*
+.ned-input/
